@@ -11,29 +11,23 @@
     </thead>
     <tbody>
         <tr>
-            <td>19-06-2021</td>
+            <td>05-10-2021</td>
             <td>0.0</td>
-            <td>cloudenum</td>
+            <td>mzhasanahesqiu</td>
             <td>Initial document</td>
         </tr>
         <tr>
-            <td>21-06-2021</td>
+            <td>05-10-2021</td>
             <td>0.1</td>
-            <td>cloudenum</td>
-            <td>Add class diagram and activity diagram.</td>
+            <td>mzhasanahesqiu</td>
+            <td>Menambahkan class diagram dan activity diagram.</td>
         </tr>
         <tr>
-            <td>21-06-2021</td>
+            <td>06-10-2021</td>
             <td>0.1.1</td>
-            <td>cloudenum</td>
-            <td>Fix some formats</td>
-        </tr>
-        <tr>
-            <td>21-06-2021</td>
-            <td>0.1.2</td>
-            <td>cloudenum</td>
-            <td>Change activity diagram</td>
-        </tr>
+            <td>mzhasanahesqiu</td>
+            <td>Memperbaiki beberapa format</td>
+        </tr>        
     </tbody>
 </table>
 <hr>
@@ -99,8 +93,8 @@ Permainan ini bertujuan untuk meng-<em>upgrade</em> setiap <em>resource</em> yan
 <a id="user-content-2-technical-overview" class="anchor" href="#2-technical-overview" aria-hidden="true"><svg class="octicon octicon-link" viewbox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><a name="user-content-technicaloverview"></a>2. Technical Overview</h2>
 <h3>
 <a id="user-content-21-target-system-requirements" class="anchor" href="#21-target-system-requirements" aria-hidden="true"><svg class="octicon octicon-link" viewbox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><a name="user-content-targetsystem"></a>2.1. Target System Requirements</h3>
-<p><strong>Platform/OS: </strong>Android 4.1 API Level 16<br>
-<strong>RAM: </strong>512MB</p>
+<p><strong>Platform/OS: </strong>Android 8.1 API Level 27<br>
+<strong>RAM: </strong>4 GB</p>
 <h3>
 <a id="user-content-22-tools-used" class="anchor" href="#22-tools-used" aria-hidden="true"><svg class="octicon octicon-link" viewbox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><a name="user-content-toolsused"></a>2.2. Tools Used</h3>
 <table role="table">
@@ -113,17 +107,17 @@ Permainan ini bertujuan untuk meng-<em>upgrade</em> setiap <em>resource</em> yan
         <tr>
             <td><strong>Prog</strong></td>
             <td>Java SDK</td>
-            <td>jdk_v1.8.0_291 and jre_v1.8.0_291-b10</td>
+            <td>jdk_v1.8.0_251</td>
         </tr>
         <tr>
             <td><strong>Prog</strong></td>
             <td>Android SDK</td>
-            <td>Android API Level 30</td>
+            <td>Android API Level 28</td>
         </tr>
         <tr>
             <td><strong>Prog</strong></td>
             <td>Unity</td>
-            <td>2020.3.2f1</td>
+            <td>2018.3.3f1</td>
         </tr>
         <tr>
             <td><strong>Prog</strong></td>
@@ -266,11 +260,11 @@ Untuk fitur <em>save cloud</em> akan menggunakan Firebase yang diakses dengan li
     <tbody>
         <tr>
             <td><strong>Email</strong></td>
-            <td>Send message to <a href="https://github.com/cloudenum">cloudenum</a> for information.</td>
+            <td>1910631170095@student.unsika.ac.id</td>
         </tr>
     </tbody>
 </table>
 <hr>
 <h2>
 <a id="user-content-6-other-notes" class="anchor" href="#6-other-notes" aria-hidden="true"><svg class="octicon octicon-link" viewbox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><a name="user-content-notes"></a>6. Other Notes</h2>
-<p>Dokumen TDD ini digunakan untuk menyelesaikan tugas DiLo Game Academy.</p></div>
+<p>Dokumen Technical Design Document ini digunakan untuk menyelesaikan tugas Studi Independen Bidang Game Design di Agate Academy.</p></div>
